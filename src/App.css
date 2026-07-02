@@ -1,0 +1,37 @@
+/* ===========================
+   Mobile Sticky First Column
+=========================== */
+
+@media (max-width: 768px) {
+  .status-table {
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  /* First column sticky */
+  .status-table th:first-child,
+  .status-table td:first-child {
+    position: sticky;
+    left: 0;
+    background: #fff;
+    z-index: 2;
+    min-width: 90px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Header first column */
+  .status-table thead th:first-child {
+    background: #005c5c;
+    color: #f5e6b3;
+    z-index: 5;
+  }
+
+  /* Header row sticky */
+  .status-table thead th {
+    position: sticky;
+    top: 0;
+    background: #005c5c;
+    color: #f5e6b3;
+    z-index: 4;
+  }
+}
