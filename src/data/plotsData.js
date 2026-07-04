@@ -1,7 +1,7 @@
 const plotsData = [
   {
     id: "1",
-    status: "Available",
+    status: "Sold",
     plotArea: 603.08,
     roadCurve: 6.84,
     no: 1,
@@ -18,7 +18,7 @@ const plotsData = [
   },
   {
     id: "2",
-    status: "Available",
+    status: "Sold",
     plotArea: 604.86,
     roadCurve: 6.84,
     no: 1,
@@ -35,7 +35,7 @@ const plotsData = [
   },
   {
     id: "3",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -52,7 +52,7 @@ const plotsData = [
   },
   {
     id: "4",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -69,7 +69,7 @@ const plotsData = [
   },
   {
     id: "5",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -86,7 +86,7 @@ const plotsData = [
   },
   {
     id: "6",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -103,7 +103,7 @@ const plotsData = [
   },
   {
     id: "7",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -120,7 +120,7 @@ const plotsData = [
   },
   {
     id: "8",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -138,7 +138,7 @@ const plotsData = [
   },
   {
     id: "9",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -156,7 +156,7 @@ const plotsData = [
   },
   {
     id: "10",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -173,7 +173,7 @@ const plotsData = [
   },
   {
     id: "11",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -190,7 +190,7 @@ const plotsData = [
   },
   {
     id: "12",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -207,7 +207,7 @@ const plotsData = [
   },
   {
     id: "13",
-    status: "Available",
+    status: "Sold",
     plotArea: 192.2,
     roadCurve: 0,
     no: 1,
@@ -429,7 +429,7 @@ const plotsData = [
   },
   {
     id: "26",
-    status: "Available",
+    status: "Sold",
     plotArea: 99.0,
     roadCurve: 0,
     no: 1,
@@ -446,7 +446,7 @@ const plotsData = [
   },
   {
     id: "27",
-    status: "Available",
+    status: "Sold",
     plotArea: 103.32,
     roadCurve: 5.39,
     no: 1,
@@ -463,7 +463,7 @@ const plotsData = [
   },
   {
     id: "28",
-    status: "Available",
+    status: "Sold",
     plotArea: 102.54,
     roadCurve: 5.39,
     no: 1,
@@ -531,7 +531,7 @@ const plotsData = [
   },
   {
     id: "32",
-    status: "Available",
+    status: "Sold",
     plotArea: 99.2,
     roadCurve: 0,
     no: 1,
@@ -548,7 +548,7 @@ const plotsData = [
   },
   {
     id: "33",
-    status: "Available",
+    status: "Sold",
     plotArea: 113.99,
     roadCurve: 5.39,
     no: 1,
@@ -565,7 +565,7 @@ const plotsData = [
   },
   {
     id: "34",
-    status: "Available",
+    status: "Sold",
     plotArea: 141.6,
     roadCurve: 5.39,
     no: 1,
@@ -582,7 +582,7 @@ const plotsData = [
   },
   {
     id: "35",
-    status: "Available",
+    status: "Sold",
     plotArea: 99.2,
     roadCurve: 0,
     no: 1,
@@ -633,7 +633,7 @@ const plotsData = [
   },
   {
     id: "38",
-    status: "Available",
+    status: "Sold",
     plotArea: 99.2,
     roadCurve: 0,
     no: 1,
@@ -650,7 +650,7 @@ const plotsData = [
   },
   {
     id: "39",
-    status: "Available",
+    status: "Sold",
     plotArea: 153.8,
     roadCurve: 5.39,
     no: 1,
@@ -667,7 +667,7 @@ const plotsData = [
   },
   {
     id: "40",
-    status: "Available",
+    status: "Sold",
     plotArea: 171.78,
     roadCurve: 5.39,
     no: 1,
@@ -684,7 +684,7 @@ const plotsData = [
   },
   {
     id: "41",
-    status: "Available",
+    status: "Sold",
     plotArea: 99.2,
     roadCurve: 0,
     no: 1,
@@ -735,7 +735,7 @@ const plotsData = [
   },
   {
     id: "44",
-    status: "Available",
+    status: "Sold",
     plotArea: 99.2,
     roadCurve: 0,
     no: 1,
@@ -752,7 +752,7 @@ const plotsData = [
   },
   {
     id: "45",
-    status: "Available",
+    status: "Sold",
     plotArea: 184.98,
     roadCurve: 5.39,
     no: 1,
@@ -786,7 +786,7 @@ const plotsData = [
   },
   {
     id: "47",
-    status: "Available",
+    status: "Sold",
     plotArea: 99.2,
     roadCurve: 0,
     no: 1,
@@ -803,7 +803,7 @@ const plotsData = [
   },
   {
     id: "48",
-    status: "Available",
+    status: "Sold",
     plotArea: 191.62,
     roadCurve: 5.39,
     no: 1,
@@ -820,7 +820,7 @@ const plotsData = [
   },
   {
     id: "49",
-    status: "Available",
+    status: "Sold",
     plotArea: 191.62,
     roadCurve: 6.05,
     no: 1,
