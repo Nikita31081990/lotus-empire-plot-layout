@@ -5,7 +5,7 @@ import { OrbitControls } from "@react-three/drei";
 
 import * as THREE from "three";
 
-import layoutMap from "../assets/final.webp";
+import layoutMap from "../assets/final.jpg";
 
 function Ground() {
   const texture = useLoader(THREE.TextureLoader, layoutMap);

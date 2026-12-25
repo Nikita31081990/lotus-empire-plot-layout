@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import layoutMap from "../assets/final.webp";
+import layoutMap from "../assets/final.jpg";
 
 import { TransformWrapper, TransformComponent } from "react-zoom-pan-pinch";
 
@@ -80,7 +80,7 @@ export default function Home() {
           </>
         ) : (
           <TransformWrapper
-            initialScale={0.9}
+            initialScale={1}
             minScale={0.9}
             maxScale={7}
             centerOnInit={true}
@@ -151,7 +151,7 @@ export default function Home() {
                           width: isMobile ? "105vw" : "auto",
                           height: isMobile ? "auto" : "100vh",
                           maxWidth: "none",
-                          maxHeight: "100vh",
+                          maxHeight: "75vh",
                           objectFit: "contain",
                           userSelect: "none",
                           pointerEvents: "none",

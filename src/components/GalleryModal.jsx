@@ -1,12 +1,12 @@
 // src/components/GalleryModal.jsx
 
 import { useState } from "react";
-import plot1 from "../assets/plot11.jpeg";
-import plot2 from "../assets/plot12.jpeg";
-import plot3 from "../assets/plot13.jpeg";
-import plot4 from "../assets/plot14.jpeg";
+import plot1 from "../assets/plot3.jpeg";
+import plot2 from "../assets/plot2.jpeg";
+import plot3 from "../assets/plot1.jpeg";
+import plot4 from "../assets/plot4.jpeg";
 
-const images = [plot1, plot2, plot3, plot4];
+const images = [ plot2, plot3, plot4];
 
 export default function GalleryModal({ onClose }) {
   const [selectedIndex, setSelectedIndex] = useState(null);

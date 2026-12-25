@@ -1,4 +1,4 @@
-import layoutMap from "../assets/final.webp";
+import layoutMap from "../assets/final.jpg";
 import PlotOverlay from "./PlotOverlay";
 
 export default function StatusModal({ onClose }) {

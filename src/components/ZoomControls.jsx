@@ -72,7 +72,7 @@ export default function ZoomControls({
       icon: <FaWhatsapp />,
       onClick: () =>
         window.open(
-          "https://wa.me/9922968687?text=Hi%20I%20want%20details%20about%20Lotus%20Landmark",
+          "https://wa.me/7558662900?text=Hi%20I%20want%20details%20about%20Lotus%20Landmark",
           "_blank",
         ),
     },

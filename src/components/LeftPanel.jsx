@@ -58,8 +58,8 @@ export default function LeftPanel() {
           textAlign: "center",
         }}
       >
-        MOUZE - SHIRASGAON, <br />
-        TQ. KHAMGAON, DISTRICT - BULDANA
+         <br />
+    KHAMGAON, DISTRICT - BULDANA
       </div>
 
       {/* FEATURES */}

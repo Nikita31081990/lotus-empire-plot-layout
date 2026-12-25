@@ -11,7 +11,7 @@ export default function PlotOverlay({
 
   return (
     <svg
-      viewBox="0 0 6144 6144"
+      viewBox="0 0 4096 2880"
       preserveAspectRatio="none"
       style={{
         position: "absolute",

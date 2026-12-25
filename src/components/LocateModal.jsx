@@ -67,7 +67,7 @@ export default function LocateModal({ onClose }) {
           }}
         >
           {/* IMAGE */}
-          <div
+          {/* <div
             style={{
               width: "100%",
               height: "180px",
@@ -76,7 +76,7 @@ export default function LocateModal({ onClose }) {
               backgroundPosition: "center",
               backgroundRepeat: "no-repeat",
             }}
-          />
+          /> */}
 
           {/* CONTENT */}
           <div style={{ padding: "20px" }}>
@@ -88,7 +88,7 @@ export default function LocateModal({ onClose }) {
                 fontWeight: "700",
               }}
             >
-              LOTUS LANDMARK
+              LOTUS EMPIRE
             </h2>
             <h3
               style={{
@@ -100,10 +100,7 @@ export default function LocateModal({ onClose }) {
               }}
             >
               Praposed Residential Layout Plan
-              <br />
-              Survey No. 115 part
-              <br />
-              Mouza-Babhali, Taluka-Daryapur, <br /> District-Amravati
+             
             </h3>
 
             {/* BUTTONS */}
@@ -183,7 +180,7 @@ export default function LocateModal({ onClose }) {
           style={{
             border: "none",
           }}
-          src="https://maps.google.com/maps?q=20.9369722,77.3013611&z=16&output=embed"
+          src="https://maps.google.com/maps?q=20.902999,77.328929&z=16&output=embed"
         />
       </div>
     </div>

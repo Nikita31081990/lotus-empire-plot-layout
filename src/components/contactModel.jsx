@@ -30,7 +30,7 @@ export default function ContactModal({ onClose }) {
               marginBottom: "25px",
             }}
           >
-            <img
+            {/* <img
               src={logo}
               alt="Lotus Landmark"
               style={{
@@ -38,7 +38,7 @@ export default function ContactModal({ onClose }) {
                 height: isMobile ? "85px" : "110px",
                 objectFit: "contain",
               }}
-            />
+            /> */}
 
             <div style={{ textAlign: isMobile ? "center" : "left" }}>
               <h2
@@ -48,7 +48,7 @@ export default function ContactModal({ onClose }) {
                   color: "#fff",
                 }}
               >
-                Lotus Landmark
+                Lotus Empire
               </h2>
 
               <p
@@ -75,7 +75,7 @@ export default function ContactModal({ onClose }) {
               marginBottom: "15px",
             }}
           >
-            Lotus Landmark offers thoughtfully planned residential plots in a
+            Lotus Empire offers thoughtfully planned residential plots in a
             peaceful and well-connected location. Build your dream home in a
             premium township designed for a better lifestyle.
           </p>
@@ -135,11 +135,11 @@ export default function ContactModal({ onClose }) {
                     fontSize: "24px",
                   }}
                 >
-                  Sohail
+                  Nikita Nawandar
                 </h3>
 
                 <a
-                  href="tel:9922968687"
+                  href="tel:7558662900"
                   style={{
                     display: "inline-block",
                     textDecoration: "none",
@@ -149,7 +149,7 @@ export default function ContactModal({ onClose }) {
                     fontSize: isMobile ? "16px" : "20px",
                   }}
                 >
-                  📞 +91 99229 68687
+                  📞 +91 7558662900
                 </a>
               </div>
             </div>

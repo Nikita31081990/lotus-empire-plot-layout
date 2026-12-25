@@ -34,7 +34,7 @@ export default function TopLogos() {
           alignItems: "center",
         }}
       >
-        <img
+        {/* <img
           src={logo}
           alt="Lotus Properties"
           style={{
@@ -42,7 +42,7 @@ export default function TopLogos() {
             height: isMobile ? "38px" : "72px",
             objectFit: "contain",
           }}
-        />
+        /> */}
       </div>
 
       {/* Center Project Name */}
@@ -69,7 +69,7 @@ export default function TopLogos() {
             lineHeight: 1.1,
           }}
         >
-          Lotus Landmark
+          Lotus Empire
         </h1>
 
         <span
@@ -95,7 +95,7 @@ export default function TopLogos() {
           alignItems: "center",
         }}
       >
-        <img
+        {/* <img
           src={mindforce}
           alt="Mindforce"
           style={{
@@ -103,7 +103,7 @@ export default function TopLogos() {
             height: isMobile ? "38px" : "90px",
             objectFit: "contain",
           }}
-        />
+        /> */}
       </div>
     </div>
   );
