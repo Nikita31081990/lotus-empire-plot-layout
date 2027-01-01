@@ -58,13 +58,17 @@ export default function InfoModal({ onClose }) {
         <button
           onClick={onClose}
           style={{
-            position: "absolute",
-            top: 15,
-            right: 15,
-            border: "none",
-            background: "transparent",
-            fontSize: 30,
+            position: "fixed",
+            top: isMobile ? "15px" : "70px",
+            right: isMobile ? "15px" : "150px",
+            border: "3px solid black",
+            background: "#fff",
+            fontSize: isMobile ? "24px" : "30px",
             cursor: "pointer",
+            color: "Black",
+            padding: isMobile ? "2px 8px" : "4px 12px",
+            borderRadius: "50%",
+            zIndex: 10000,
           }}
         >
           ×
